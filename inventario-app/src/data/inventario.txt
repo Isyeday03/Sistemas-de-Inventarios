@@ -1,0 +1,5 @@
+El archivo /inventario-app/inventario-app/src/data/inventario.txt se utilizará para almacenar el inventario en formato de texto. Inicialmente, este archivo estará vacío, ya que no hay productos que listar al comienzo. 
+
+Por lo tanto, el contenido del archivo será:
+
+# Este archivo se utiliza para almacenar el inventario en formato de texto.
